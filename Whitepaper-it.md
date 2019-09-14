@@ -1,3 +1,3 @@
 Parti del Whitepaper:
 
-* Prefazione
+* [Prefazione](https://github.com/CryptoHideCoin/Whitepaper/wiki/Whitepaper-It-Prefazione)
