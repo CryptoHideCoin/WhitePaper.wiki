@@ -1,3 +1,4 @@
-Parti del Whitepaper:
+Capitoli principali del **Whitepaper**:
 
 * [Prefazione](https://github.com/CryptoHideCoin/Whitepaper/wiki/Whitepaper-It-Prefazione)
+* [Guida alla consultazione](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Guida-alla-consultazione)
