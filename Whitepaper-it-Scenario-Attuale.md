@@ -1,14 +1,12 @@
 ## In premessa
 
-Questo decennio ha prodotto, in campo informatico, due grandi scoperte tecnologiche:la  **blockchain** e le **cripto valute**.
+Questo decennio ha prodotto, in campo informatico, due grandi scoperte tecnologiche: la **blockchain** e le **criptovalute**, elementi in cui sono numerosi i campi d'applicazione e che trovano quotidianamente spazio nelle nostre vite.
 
-Elementi in cui sono numerosi i campi d'applicazione e che trovano quotidianamente spazio nelle nostre vite.
-
-Per essere dei concetti nuovi, giorno dopo giorno, diventano sempre più familiari: avvengono chiarimenti *normativi*, *scientifici*, *contrattuali*, *commerciali*, *approfondimenti tv*, etc.
+Sebbene essi siano dei concetti nuovi, grazie alla diffusione crescente sulla stampa, in televisione e su Internet, essi diventano sempre più familiari al grande pubblico.<br />
 <br/><br/><br/><br/>
 ## Andamento di mercato
 
-Di seguito è riportata la capitalizzazione media del segmento delle cripto valute distinta per anno:
+Di seguito è riportata la capitalizzazione media del segmento delle **criptovalute** distinta per anno:
 
 | Anno | Capitalizzazione (in dollari) |
 | ------ | ------ |
@@ -26,10 +24,11 @@ Di seguito è riportata la capitalizzazione media del segmento delle cripto valu
 
 La tabella illustra il crescente interesse del mercato per il settore.
 
-Il numero delle cripto valute è cresciuto in pochi anni da un ridotto numero ad un numero consistente.
+Il numero delle **criptovalute** è cresciuto in pochi anni da un ridotto numero ad un numero consistente.
 <br/><br/><br/>
 ## La nostra ipotesi
 
-Sia gli **sviluppi tecnici**, **normativi** che l'**apprezzamento degli utenti** portano a pensare che in futuro andremo incontro ad un'adozione di massa di **cripto valute** e **servizi blockchain**.
+Sia gli **sviluppi tecnici**, **normativi**, che l'**apprezzamento degli utenti** portano a pensare che in futuro andremo incontro ad un'adozione di massa di **criptovalute** e **servizi blockchain**.
 
-Per questa ragione abbiamo elaborato un modello di *blockchain* polifunzionale (basato su un coin nativo) atto a risolvere numerose necessità che esporremo in questo documento oltreché consentirà alle piccole realtà e privati di presentare e trarre vantaggi dalla propria strategia decentralizzata.
+Per questa ragione, abbiamo elaborato un modello di *blockchain* polifunzionale (basato su una moneta nativa) atto a risolvere le numerose necessità che esporremo in questo documento. <br />
+Questo modello è pensato per consentire a piccole realtà e privati, di trarre vantaggi e poter offrire le proprie soluzioni decentralizzate.
