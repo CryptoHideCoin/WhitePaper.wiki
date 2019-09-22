@@ -11,7 +11,7 @@ Tra questi rileviamo i seguenti:<br/><br/>
 
 2.  Troppe blockchain sono **dispendiose dal punto di vista energetico**.
 
-3.  E' ancora alto il divario tra i **costi delle transazioni dei servizi** in criptovaluta e i servizi tradizionali.
+3.  E' ancora alto il divario tra i **costi delle transazioni dei servizi** in criptovaluta e tra quelli dei servizi tradizionali.
 
 4. Le blockchain/criptovalute attuali NON consentono ancora un adeguato **livello di privacy**; le uniche che affrontano il problema non sono inquadrabili con nessuno degli standard in materia di antiriciclaggio.
 
