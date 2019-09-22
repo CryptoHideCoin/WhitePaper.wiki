@@ -13,7 +13,7 @@ Tra questi rileviamo i seguenti:<br/><br/>
 
 3.  E' ancora alto il divario tra i **costi delle transazioni dei servizi** in criptovaluta e tra quelli dei servizi tradizionali.
 
-4. Le blockchain/criptovalute attuali NON consentono ancora un adeguato **livello di privacy**; le uniche che affrontano il problema non sono inquadrabili con nessuno degli standard in materia di antiriciclaggio.
+4. Le blockchain/criptovalute attuali **non** consentono ancora un adeguato **livello di privacy**; le uniche che affrontano il problema non sono inquadrabili con nessuno degli standard in materia di antiriciclaggio.
 
 5. Blockchain ghettizzate alla risoluzione di un problema specifico
 <br>
