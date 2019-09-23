@@ -5,3 +5,4 @@ Capitoli principali del **Whitepaper**:
 * [Esclusione di responsabilità](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Esclusione-di-responsabilita)
 * [Scenario attuale](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Scenario-Attuale)
 * [Il problema](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Il-problema)
+* [Il progetto](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Il-Progetto)
