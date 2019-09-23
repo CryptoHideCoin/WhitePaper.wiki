@@ -10,3 +10,4 @@ If you want to contribute contact us.
 Language list:
 
 * [Italian Whitepaper](https://github.com/CryptoHideCoin/Whitepaper/wiki/Whitepaper-it)
+* [English Whitepaper]()
