@@ -6,3 +6,4 @@ Capitoli principali del **Whitepaper**:
 * [Scenario attuale](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Scenario-Attuale)
 * [Il problema](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Il-problema)
 * [Il progetto](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Il-Progetto)
+* [La soluzione](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-La-Soluzione)
