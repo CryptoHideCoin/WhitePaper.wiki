@@ -5,7 +5,9 @@ Gli ambiti di applicazione di **Crypto Hide Coin** sono:
 *  **Certificazione** professionale
 *  **e-Voting** / **sondaggi**
 *  **Accreditamento previsionale** e/o **analitico**
-*  Automazione del processo di **riscatto assicurativo** / scommesse, **raccolta fondi** e **garanzie**
+*  Automazione del processo di **riscatto assicurativo** / scommessa
+*  **Raccolta fondi** 
+*  **Fondi a Garanzia**
 *  **Annotazione di proprietà**, **registrazione di copyright** e **trasferimento di proprietà**
 *  **Gestione abbonamenti**
 *  **Gestione sottoscrizioni**
