@@ -15,6 +15,6 @@ Its peculiarities are:
 * Implement **social collaboration**<br />
 * Guarantees **e-voting**<br /><br />
 
-The _cryptographic base_ on which it rests is the **SHA-25**6 while the reference protocol is **CHPSv_x**.<br />
+The _cryptographic base_ on which it rests is the **SHA-256** while the reference protocol is **CHPSv_x**.<br />
 
 A system rich in third-party services based on fair value exchange.
