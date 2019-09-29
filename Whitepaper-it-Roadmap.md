@@ -10,6 +10,6 @@ Di seguito il riepilogo suddiviso per anno:<br/>
 | 2023 | Servizi per lo sviluppo di progetti collaterali |
 | 2024 | Sistema monetario a valore unico<br/>Sistema monetario personalizzato |
 | 2025 | Integrazione per il sistema di finanziario fiduciario |
-| 2026 | Social Finance Network |
+| 2026 | Financial Social Network |
 | 2027 | Integrazione con servizi web a valore aggiunto |
 | 2028 | Servizi per la diffusione extraweb |
