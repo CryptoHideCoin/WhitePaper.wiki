@@ -1,4 +1,4 @@
-Il progetto prevede un lungo termine per essere completamente dispiegato e ultimare una diffusione capillare.<br/><br/>
+Il progetto prevede un periodo di tempo lungo per essere dispiegato e capillarizzato.<br/><br/>
 Di seguito il riepilogo suddiviso per anno:<br/> 
 
 | Anno | Copertura funzionale |
