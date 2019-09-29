@@ -12,4 +12,4 @@ Di seguito il riepilogo suddiviso per anno:<br/>
 | 2025 | Integrazione per il sistema di finanziario fiduciario |
 | 2026 | Financial Social Network |
 | 2027 | Integrazione con servizi web a valore aggiunto |
-| 2028 | Servizi per la diffusione extraweb |
+| 2028 | servizi per la diffusione nell'economia reale |
