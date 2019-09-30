@@ -14,4 +14,4 @@ Capitoli principali del **Whitepaper**:
 
 **Fondamentali**:
 
-* [Articolo 1 Definizione di Crypto Hide Coin](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-1-Definizione-di-Crypto-Hide-Coin)
+* [Articolo 1 - Definizione di Crypto Hide Coin](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-1-Definizione-di-Crypto-Hide-Coin)
