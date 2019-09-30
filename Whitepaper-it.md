@@ -12,4 +12,6 @@ Capitoli principali del **Whitepaper**:
 * [Storia di questo progetto](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Storia-di-questo-progetto)
 * [Roadmap](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Roadmap)
 
-**Fondamentali**
+**Fondamentali**:
+
+* [Articolo 1 Definizione di Crypto Hide Coin](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-1-Definizione-di-Crypto-Hide-Coin)
