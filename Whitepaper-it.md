@@ -19,3 +19,4 @@ Capitoli principali del **Whitepaper**:
 * [Articolo 3 - Il Registro Pubblico Decentralizzato](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-3-Il-Registro-Pubblico-Decentralizzato)
 * [Articolo 4 - I Wallet](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-4-I-Wallet)
 * [Articolo 5 - Rete sincronizzata](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-5-Rete-sincronizzata)
+* [Articolo 6 - Il peer Genesis](https://github.com/CryptoHideCoin/WhitePaper/wiki/Articolo-6-Il-peer-Genesis)
