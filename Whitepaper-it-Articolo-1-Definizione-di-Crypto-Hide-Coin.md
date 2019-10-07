@@ -1,11 +1,11 @@
-**Crypto Hide Coin** è un'infrastruttura **Peer-to-Peer** *controllata* ( *permissioned*), *decentralizzata*, *aperta*, *trasparente*, *scalabile*, *esplorabile* e *sicura*.
+**Crypto Hide Coin** è un'infrastruttura **Peer-to-Peer** *controllata* (*permissioned*), *decentralizzata*, *aperta*, *trasparente*, *scalabile*, *esplorabile* e *sicura*.
 
-Le informazioni contenute sono state garantite da tutti i *peer* attivi e sono integre in ogni sua parte.
-Chiunque può verificare la veriticità delle informazioni contenute.
+Le informazioni contenute sono state garantite da tutti i *peer* attivi e sono integre in ogni loro parte.
+Chiunque può verificare la veridicità delle informazioni contenute.
 
-Essa si basa sul protocollo **CHPSv_x**.
+**Crypto Hide Coin** si basa sul protocollo **CHPSv_x**.
 
-La *mutua cooperazione* dei *peer* aderenti al circuito consentono l'espletazione dei servizi indicati di seguito:
+La *mutua cooperazione* dei *peer* aderenti al circuito consentono l'espletamento dei servizi indicati di seguito:
 
 *  **Scambio di valore**
 *  **Riconoscimento**
