@@ -1,6 +1,6 @@
 **Crypto Hide Coin Decentralized Trustless** è una **piattaforma** interamente *decentralizzata* basata su un'infrastruttura <b>peer-to-peer</b>.<br />
 
-Attraverso l'uso combinato tra **registro pubblico distribuito** e relazione *fiduciaria* (**gatechain**) è consentita ai *membri della community* piena libertà di **scelta del grado di riservatezza** o di **trasparenza** da adoperare nello **scambio di informazioni personali** e **valore**.<br /><br />
+Attraverso l'uso combinato di **registro pubblico distribuito** e relazione *fiduciaria* (**gatechain**) è consentita ai *membri della community* piena libertà di **scelta del grado di riservatezza** o di **trasparenza** da adoperare nello **scambio di informazioni personali** e **valore**.<br /><br />
 Questo sistema supera l'*annoso* ed *ambizioso* problema di porre sullo stesso piano *trasparenza* e *riservatezza*: il perfetto connubio tra *pubblico* e *privato*!<br/>
 <br /><br />
 **Crypto Hide Coin Decentralized Trustless** si pone come ecosistema completo di *servizi utili*, in *continua espansione*, a forte *impatto sociale*, *innovativi* e perfettamente *integrati* tra di loro.<br/>
