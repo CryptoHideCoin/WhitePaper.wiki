@@ -1,0 +1,3 @@
+Ogni *peer*, che svolge l'attività di controllo e di gestione attiva della **[Transaction Chain](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-3-Il-Registro-Pubblico-Decentralizzato)**, è obbligato ad *impegnare* dei fondi, come descritto all'interno dell'[articolo 5](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-5-Rete-sincronizzata).
+<br/>
+La *quota proporzionale* dei *fondi impegnati* rappresenta il "peso" del voto esercitato per ogni *transazione validata*.
