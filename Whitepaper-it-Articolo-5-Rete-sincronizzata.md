@@ -2,7 +2,7 @@ Ogni *peer* ammesso al circuito **Crypto Hide Coin** ed ha i seguenti oneri:
 
 1. **Verificare l'integrità** della [Transaction Chain](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-3-Il-Registro-Pubblico-Decentralizzato)
 2. Gestire le **richieste provenienti dai client** ([Wallet](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-4-I-Wallet)) 
-3. Gestire le **richieste di ammissione** provenienti da potenziali nuovi peer
+3. Gestire le **richieste di ammissione** provenienti da potenziali nuovi *peer*
 4. Gestire le **richieste inoltrate** da altri *peer*
 5. **Validare formalmente** le richieste ricevute
 6. **Propagare** al network la richiesta validata
