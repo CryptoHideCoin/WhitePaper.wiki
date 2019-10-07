@@ -1,0 +1,1 @@
+Un **Wallet** o **portafoglio elettronico** è rappresentato da un software (programma) o servizio web che consente, attraverso il collegamento alla rete **peer-2-peer**, di *conservare* e *gestire* **criptovalute**.
