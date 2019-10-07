@@ -3,7 +3,7 @@ Ogni *peer* appartenente al network deve essere precedentemente accettato dal ne
 Ogni *peer*, per essere ammesso al circuito, deve **disporre dei seguenti requisiti**:
 
 1. Essere associato ad un *indirizzo di un [wallet](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-4-I-Wallet)*
-2. Avere un **wallet con saldo maggiore di zero** (ad eccezione del Nodo di genesis)
+2. Avere un **wallet con saldo maggiore di zero** (ad eccezione del Nodo genesis)
 3. Presentare *domanda formalmente valida*
 4. Offrire a **garanzia l'intero saldo**
 5. Supportare la **versione minima** del protocollo
