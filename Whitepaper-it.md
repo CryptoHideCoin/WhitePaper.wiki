@@ -16,3 +16,5 @@ Capitoli principali del **Whitepaper**:
 
 * [Articolo 1 - Definizione di Crypto Hide Coin](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-1-Definizione-di-Crypto-Hide-Coin)
 * [Articolo 2 - Principio di funzionamento](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-1-Definizione-di-Crypto-Hide-Coin)
+* [Articolo 3 - Il Registro Pubblico Decentralizzato](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-3-Il-Registro-Pubblico-Decentralizzato)
+* [Articolo 4 - I Wallet](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-4-I-Wallet)
