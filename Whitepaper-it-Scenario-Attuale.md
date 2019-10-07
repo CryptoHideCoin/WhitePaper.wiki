@@ -24,11 +24,11 @@ Di seguito è riportata la capitalizzazione media del segmento delle **criptoval
 
 La tabella illustra il crescente interesse del mercato per il settore.
 
-Il numero delle **criptovalute** è cresciuto in pochi anni da un ridotto numero ad un numero consistente.
+Il numero delle **criptovalute** è cresciuto in pochi anni da un ridotto paniere ad una quantità consistente.
 <br/><br/><br/>
 ## La nostra ipotesi
 
-Sia gli **sviluppi tecnici**, **normativi**, che l'**apprezzamento degli utenti** portano a pensare che in futuro andremo incontro ad un'adozione di massa di **criptovalute** e **servizi blockchain**.
+Sia gli **sviluppi tecnici e normativi**, che l'**apprezzamento degli utenti** portano a pensare che in futuro andremo incontro ad un'adozione di massa di **criptovalute** e **servizi blockchain**.
 
-Per questa ragione, abbiamo elaborato un modello di *blockchain* polifunzionale (basato su una moneta nativa) atto a risolvere le numerose necessità che esporremo in questo documento. <br />
+Per questa ragione, abbiamo elaborato un modello di *blockchain* polifunzionale basato su una moneta nativa, atto a risolvere le numerose necessità che esporremo in questo documento. <br />
 Questo modello è pensato per consentire a piccole realtà e privati, di trarre vantaggi e poter offrire le proprie soluzioni decentralizzate.
