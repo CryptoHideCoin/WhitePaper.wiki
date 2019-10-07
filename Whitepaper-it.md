@@ -23,4 +23,4 @@ Capitoli principali del **Whitepaper**:
 * [Articolo 7 - Il consenso basato sul maggiore interesse](https://github.com/CryptoHideCoin/WhitePaper/wiki/Articolo-7-Il-consenso-basato-sul-maggiore-interesse)
 * [Articolo 8 - Network basato su una rete permissioned](https://github.com/CryptoHideCoin/WhitePaper/wiki/Articolo-8-Network-basato-su-una-rete-permissioned)
 * [Articolo 9 - Contratto di scambio valore](https://github.com/CryptoHideCoin/WhitePaper/wiki/Articolo-9-Contratto-di-scambio-valore)
-* [Articolo 10 Proposizione aggiornamento Transaction Chain](https://github.com/CryptoHideCoin/WhitePaper/wiki/Articolo-10-Proposizione-aggiornamento-Transaction-Chain)
+* [Articolo 10 - Proposizione aggiornamento Transaction Chain](https://github.com/CryptoHideCoin/WhitePaper/wiki/Articolo-10-Proposizione-aggiornamento-Transaction-Chain)
