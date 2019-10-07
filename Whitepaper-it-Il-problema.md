@@ -5,7 +5,7 @@ Infine, l'ultima generazione di criptovalute presenta una **migliore articolazio
 <br/>
 Nonostante gli sforzi effettuati dalle numerose community di altcoin, ad oggi rileviamo numerosi problemi con soluzioni più o meno improvvisate.
 <br/><br/>
-Tra questi rileviamo i seguenti:<br/><br/>
+Tra questi segnaliamo i seguenti:<br/><br/>
 
 1.  Solo un numero modesto di blockchain offre **tempi accettabili** di conferma delle transazioni.
 
@@ -15,7 +15,7 @@ Tra questi rileviamo i seguenti:<br/><br/>
 
 4. Le blockchain/criptovalute attuali **non** consentono ancora un adeguato **livello di privacy**; le uniche che affrontano il problema non sono inquadrabili con nessuno degli standard in materia di antiriciclaggio.
 
-5. Esistono blockchain _ghettizzate_ alla risoluzione di un problema specifico
+5. Alcune blockchain sono _ghettizzate_ per la risoluzione di un problema specifico
 <br>
 
 **Crypto Hide Coin Decentralized Trustless** affronta e risolve i citati problemi.<br/>
