@@ -5,3 +5,4 @@ Chapter of Whitepaper:
 * [Exclusion of liability](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Exclusion-of-liability)
 * [Current Scenario](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Current-Scenario)
 * [The problem](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-The-Problem)
+* [The project](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-The-Project)
