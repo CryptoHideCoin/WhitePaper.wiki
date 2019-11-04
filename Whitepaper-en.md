@@ -15,3 +15,4 @@ Chapter of **Whitepaper**:
 **Fundamental**:
 
 * [Article 1 - Definition of Crypto Hide Coin](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-1-Definition-of-Crypto-Hide-Coin)
+* [Article 2 - Principle of operation](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-2-Principle-of-operation)
