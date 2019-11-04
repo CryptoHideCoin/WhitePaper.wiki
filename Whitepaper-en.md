@@ -10,3 +10,4 @@ Chapter of Whitepaper:
 * [Areas of application](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Area-Of-Application)
 * [Technical specifications](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Technical-specifications)
 * [History of this project](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-History-of-this-project)
+* [Roadmap](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Roadmap)
