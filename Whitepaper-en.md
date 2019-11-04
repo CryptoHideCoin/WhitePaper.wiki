@@ -14,4 +14,4 @@ Chapter of **Whitepaper**:
 
 **Fundamental**:
 
-* [Article 1 - Definition of Crypto Hide Coin](https://github.com/CryptoHideCoin/WhitePaper/wiki/Article-1-Definition-of-Crypto-Hide-Coin)
+* [Article 1 - Definition of Crypto Hide Coin](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-1-Definition-of-Crypto-Hide-Coin)
