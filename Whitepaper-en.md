@@ -6,3 +6,4 @@ Chapter of Whitepaper:
 * [Current Scenario](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Current-Scenario)
 * [The problem](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-The-Problem)
 * [The project](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-The-Project)
+* [The solution](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-The-Solution)
