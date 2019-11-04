@@ -1,4 +1,4 @@
-Chapter of Whitepaper:
+Chapter of **Whitepaper**:
 
 * [In abstract](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-In-abstract)
 * [Consultation Guide](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Consultation-Guide)
@@ -11,3 +11,7 @@ Chapter of Whitepaper:
 * [Technical specifications](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Technical-specifications)
 * [History of this project](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-History-of-this-project)
 * [Roadmap](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Roadmap)
+
+**Fundamental**:
+
+* [Article 1 - Definition of Crypto Hide Coin](https://github.com/CryptoHideCoin/WhitePaper/wiki/Article-1-Definition-of-Crypto-Hide-Coin)
