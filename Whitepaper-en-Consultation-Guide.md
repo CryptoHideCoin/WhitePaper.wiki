@@ -12,7 +12,7 @@ For a better understanding it is necessary to have an essential knowledge of the
 This document was written on 1 September 2019 and refers to the first version of the Whitepaper.
 Updates and developments can be followed at the following addresses:
 
-* Official Crypto Hide Coin website
-* Github
+* [Official Site Crypto Hide Coin](https://www.cryptohidecoin.org) <br />
+* [Github](https://github.com/CryptoHideCoin)
 
 The **technical specifications** of the protocol are available within the **Yellowpaper**.
