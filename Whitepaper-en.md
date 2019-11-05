@@ -12,7 +12,7 @@ Chapters of **Whitepaper**:
 * [History of this project](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-History-of-this-project)
 * [Roadmap](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Roadmap)
 
-**Fundamental**:
+**Fundamentals**:
 
 * [Article 1 - Definition of Crypto Hide Coin](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-1-Definition-of-Crypto-Hide-Coin)
 * [Article 2 - Principle of operation](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-2-Principle-of-operation)
