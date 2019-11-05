@@ -18,3 +18,4 @@ Chapter of **Whitepaper**:
 * [Article 2 - Principle of operation](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-2-Principle-of-operation)
 * [Article 3 - Decentralized Public Registry](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-3-Decentralized-Public-Registry)
 * [Article 4 - The Wallet](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-4-The-Wallet)
+* [Article 5 - Synchronized network](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-5-Synchronized-network)
