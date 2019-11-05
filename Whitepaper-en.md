@@ -19,3 +19,4 @@ Chapters of **Whitepaper**:
 * [Article 3 - Decentralized Public Registry](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-3-Decentralized-Public-Registry)
 * [Article 4 - The Wallet](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-4-The-Wallet)
 * [Article 5 - Synchronized network](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-5-Synchronized-network)
+* [Article 6 - Genesis Peer](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-6-Genesis-Peer)
