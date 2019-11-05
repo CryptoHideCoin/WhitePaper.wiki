@@ -1,0 +1,2 @@
+Each _peer_, who carries out the activity of control and active management of the Transaction Chain, is obliged to commit funds, as described in article 5.
+The _proportional share_ of the _funds committed represents_ the "weight" of the vote exercised for each _validated transaction_.
