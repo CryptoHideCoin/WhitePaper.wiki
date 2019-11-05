@@ -20,3 +20,6 @@ Chapters of **Whitepaper**:
 * [Article 4 - The Wallet](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-4-The-Wallet)
 * [Article 5 - Synchronized network](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-5-Synchronized-network)
 * [Article 6 - Genesis Peer](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-6-Genesis-Peer)
+* [Article 7 - 
+Consensus based on greater interest](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-7-
+Consensus-based-on-greater-interest)
