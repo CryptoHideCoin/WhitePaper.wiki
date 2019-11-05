@@ -1,7 +1,7 @@
 Each peer admitted to the **Crypto Hide Coin** circuit has the following charges:
 
 * **Check the integrity** of the [Transaction Chain](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-3-Decentralized-Public-Registry)
-* Manage **client requests** (Wallet)
+* Manage **client requests** ([Wallet](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-4-The-Wallet))
 * Manage **admission requests** from potential new peers
 * Manage **requests submitted** by other peers
 * **Formally validate** the requests received
