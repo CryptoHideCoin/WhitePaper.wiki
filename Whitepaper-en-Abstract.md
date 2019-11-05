@@ -1,6 +1,6 @@
 This document is dedicated to the **blockchain** and **cryptocurrency** called **Crypto Hide Coin**.<br />
 <br />
-**Crypto Hide Coin** is a **decentralized cryptocurrency** at the base of a third generation **blockchain ecosystem**.<br />
+**Crypto Hide Coin** is a **decentralized cryptocurrency** at the base of a third-generation **blockchain ecosystem**.<br />
 **Crypto Hide Coin** is an advanced *cryptocurrency* designed for modern communities focused on growth and development.<br/><br />
 Its peculiarities are:
 
