@@ -1,0 +1,1 @@
+A **Wallet** or **electronic wallet** is represented by a software (program) or web service that allows, through the connection to the **peer-2-peer** network, to store and manage **cryptocurrencies**.
