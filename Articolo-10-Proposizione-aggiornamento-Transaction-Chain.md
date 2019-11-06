@@ -2,7 +2,7 @@ Il registro della **[Transaction Chain](https://github.com/CryptoHideCoin/WhiteP
 
 Dal momento della ricezione della richiesta è necessario svolgere una verifica completa; essa determinerà l'**accoglimento** o il **rigetto** della richiesta stessa.
 
-Il *peer *che ha *raccolto*, *processato* ed *inoltrato* la richiesta assume il nome di **Starter peer**.
+Il _peer_ che ha *raccolto*, *processato* ed *inoltrato* la richiesta assume il nome di **Starter peer**.
 
 In caso di accoglimento, all'intero network sarà inoltrato un messaggio accompagnatorio dell'originale con la proposta di aggiornamento della **[Transaction Chain](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-it-Articolo-3-Il-Registro-Pubblico-Decentralizzato)**.
 
