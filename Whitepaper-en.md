@@ -21,3 +21,4 @@ Chapters of **Whitepaper**:
 * [Article 5 - Synchronized network](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-5-Synchronized-network)
 * [Article 6 - Genesis Peer](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-6-Genesis-Peer)
 * [Article 7 - Consensus based on greater interest](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-7-Consensus-based-on-greater-interest)
+* [Article 8 - Network based on a permissioned network](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-8-Network-based-on-a-permissioned-network)
