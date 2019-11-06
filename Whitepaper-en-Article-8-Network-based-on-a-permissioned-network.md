@@ -1,0 +1,11 @@
+Each _peer_ belonging to the network must be previously accepted by the network itself.
+
+Each _peer_, to be admitted to the circuit, must **have the following requirements**:
+
+Be associated with a _wallet address_
+Have a **wallet with a balance greater than zero** (except for the Nodo genesis)
+Submit a _formally valid application_
+Offer the **entire balance as collateral**
+Support the **minimum version** of the protocol
+Having checked the **Transaction Chain** ledger published by the network
+Accept the active **Transaction Chain** on the network
