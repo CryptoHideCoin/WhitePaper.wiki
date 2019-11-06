@@ -23,3 +23,4 @@ Chapters of **Whitepaper**:
 * [Article 7 - Consensus based on greater interest](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-7-Consensus-based-on-greater-interest)
 * [Article 8 - Network based on a permissioned network](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-8-Network-based-on-a-permissioned-network)
 * [Article 9 - Value exchange contract](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-9-Value-exchange-contract)
+* [Article 10 - Transaction Chain update proposition](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-10-Transaction-Chain-update-proposition)
