@@ -7,5 +7,5 @@ Have a **wallet with a balance greater than zero** (except for the Nodo genesis)
 Submit a _formally valid application_
 Offer the **entire balance as collateral**
 Support the **minimum version** of the protocol
-Having checked the **Transaction Chain** ledger published by the network
-Accept the active **Transaction Chain** on the network
+Having checked the **[Transaction Chain](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-3-Decentralized-Public-Registry)** ledger published by the network
+Accept the active **[Transaction Chain](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Article-3-Decentralized-Public-Registry)** on the network
