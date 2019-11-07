@@ -7,7 +7,7 @@ Le caratteristiche di questo strumento sono:
 *  Annotazione delle **informazioni polimorfiche**
 *  Integrazione con **sidechain**
 *  Consenso basato su **Proof of Stake**
-*  Certificazioni basate su **Proof of Identity**
+*  Certificazioni basate su **Proof of Existence**
 *  **Scambio di valore** tra soggetti singoli o multipli con quote paritarie o diversificate
 *  **Transazioni a firma singola o multipla o differita o in tempo reale**
 *  **Registrazione di domini monolivello e multilivello**
