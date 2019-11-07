@@ -7,7 +7,7 @@ The features of this tool are:
 * Annotation of **polymorphic information**
 * Integration with **sidechain**
 * Consent based on **Proof of Stake**
-* Certifications based on **Proof of Identity**
+* Certifications based on **Proof of Existence**
 * **Exchange of value** between single or multiple subjects with equal or diversified shares
 * **Single or multiple or deferred or real-time transactions**
 * **Registration of monolayer and multilevel domains**
