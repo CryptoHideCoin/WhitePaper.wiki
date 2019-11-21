@@ -9,7 +9,7 @@ Its peculiarities are:
 * It is **extensible** through the **Extended Chain**, which will be introduced later.<br />
 * It implements real-time **Transaction Technology** (**Transaction Chain Ledger**)<br />
 * It includes **trustless masternodes**, designed for a **reduced energy impact** (**eco-green**)<br />
-* The network is *entirely and constantly synchronized*
+* The network is **entirely and constantly synchronized**
 * Its **transaction guarantee** is based on **Proof of Stake** (**PoS**) *consensus*<br />
 * The system is **multilayer**<br />
 * It implements **social collaboration**<br />
