@@ -1,6 +1,6 @@
 Chapters of **Whitepaper**:
 
-* [Abstract](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-In-abstract)
+* [Abstract](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Abstract)
 * [Consultation Guide](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Consultation-Guide)
 * [Exclusion of liability](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Exclusion-of-liability)
 * [Current Scenario](https://github.com/CryptoHideCoin/WhitePaper/wiki/Whitepaper-en-Current-Scenario)
