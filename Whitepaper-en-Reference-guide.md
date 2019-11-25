@@ -9,7 +9,7 @@ This whitepaper addresses the theme of the decentralized world: **Blockchain**, 
 Technical expertise is NOT required in order to understand this document.
 For a better understanding, it is necessary to have an essential knowledge of the world of **blockchain** and **cryptocurrencies**, while, to fully comprehend each part of the project, it is advisable to delve into these topics.
 
-This document was written on September 1st, 2019, and refers to the first version of the Whitepaper.
+This document was written on September 1st, 2019, and refers to the first version of whitepaper.
 Updates and developments will be available at the following addresses:
 
 * [Official Site Crypto Hide Coin](https://www.cryptohidecoin.org) <br />
