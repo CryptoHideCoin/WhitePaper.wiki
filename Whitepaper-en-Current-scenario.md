@@ -22,7 +22,7 @@ The average capitalization of the **cryptocurrency** segment, grouped by year, i
 | 2018 | 785 billions | 
 | 2019 | 128 billions | 
 
-The above table illustrates the growing market interest in the sector.
+The above table shows the growing market interest in the sector.
 
 The number of **cryptocurrencies** has grown in a few years from a small basket into a substantial amount.
 <br/><br/><br/>
